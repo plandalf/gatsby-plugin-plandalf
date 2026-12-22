@@ -6,10 +6,10 @@ The browser loads Plandalf’s script at `https://<host>/js/plandalf-sdk.js` asy
 
 ## Install
 
-Use Gatsby 5.0.0 through 5.x. Remove any separate Plandalf script tag. Install version 1.0.0 from the GitHub release.
+Use Gatsby 5.0.0 through 5.x. Remove any separate Plandalf script tag.
 
 ```sh
-npm install https://github.com/plandalf/gatsby-plugin-plandalf/releases/latest/download/gatsby-plugin-plandalf-1.0.0.tgz
+npm install gatsby-plugin-plandalf
 ```
 
 Add the plugin in gatsby-config.js.
